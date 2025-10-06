@@ -1,0 +1,36 @@
+h1{
+    color: indianred;
+}
+p{
+    color: coral;
+    
+}
+span{
+    background-color: brown;
+    color: azure;
+}
+.container{
+    border: 5px double orchid;
+    width: 500px;
+    height: 400px;
+background-color: rgb(28, 74, 82);
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+justify-content: center;
+
+}
+.container div{
+    border: 3px double orchid;
+    width: 150px;
+    height: 100px;
+    background-color: blue;
+}
+
+.box2{
+    background-color: darkcyan;
+
+}
+.box3{
+    background-color: cyan;
+}
